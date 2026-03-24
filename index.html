@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الفرقدين لخدمات الحجاج - تسجيل</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --logo-blue: #1d3a8a;
+            --logo-yellow: #ffef00;
+            --logo-orange: #f36f21;
+            --dark-text: #0a1931;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, var(--logo-blue) 0%, #162a61 100%);
+            background-attachment: fixed;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.98);
+            width: 100%;
+            max-width: 650px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            border-top: 8px solid var(--logo-yellow);
+            overflow: hidden;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 30px 35px;
+            background: #fff;
+            gap: 20px;
+        }
+
+        .header-content { text-align: right; flex: 1; }
+        .logo-text { font-size: 28px; font-weight: 900; color: var(--logo-blue); margin: 0; line-height: 1.2; }
+        .sub-text { font-size: 17px; color: var(--logo-orange); font-weight: 700; margin-top: 8px; line-height: 1.5; }
+        .logo-img { width: 120px; height: 120px; object-fit: contain; }
+
+        .header-borders { width: 100%; display: flex; flex-direction: column; }
+        .line { width: 100%; position: relative; box-shadow: 0 -2px 0 0 #fff, 0 2px 0 0 #fff; margin-bottom: 2px; }
+        .line-yellow { background: var(--logo-yellow); height: 12px; }
+        .line-orange { background: var(--logo-orange); height: 16px; }
+        .line-blue   { background: var(--logo-blue);   height: 20px; }
+
+        .content { padding: 30px; }
+        
+        /* تنسيق عنوان الاستمارة الجديد */
+        .main-form-title {
+            text-align: center;
+            background: #f8faff;
+            padding: 15px;
+            margin: -30px -30px 20px -30px;
+            border-bottom: 1px solid #e5e7eb;
+            color: var(--logo-blue);
+            font-size: 20px;
+            font-weight: 800;
+        }
+
+        .section-title { font-size: 15px; font-weight: 700; color: var(--logo-blue); margin: 20px 0 15px 0; display: flex; align-items: center; gap: 10px; border-bottom: 2px solid var(--logo-yellow); padding-bottom: 8px; }
+
+        .form-group { margin-bottom: 18px; display: flex; flex-direction: column; }
+        label { font-size: 13px; font-weight: 700; margin-bottom: 6px; color: var(--dark-text); }
+
+        .input-wrapper { position: relative; width: 100%; }
+        .input-wrapper i { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: var(--logo-orange); font-size: 15px; pointer-events: none; z-index: 5; }
+
+        input, select {
+            width: 100%;
+            height: 48px;
+            padding: 0 40px 0 15px;
+            border: 1.5px solid #d1d5db;
+            border-radius: 10px;
+            font-family: 'Cairo';
+            font-size: 14px;
+            box-sizing: border-box;
+            background-color: #fff;
+        }
+
+        /* تنسيق حقل التاريخ لمنع التداخل الظاهر في الصور */
+        .date-input {
+            direction: ltr !important;
+            text-align: left !important;
+            padding-left: 15px !important;
+            padding-right: 40px !important;
+        }
+
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+
+        @media (max-width: 550px) {
+            .header { flex-direction: column-reverse; text-align: center; padding: 20px; }
+            .header-content { text-align: center; }
+            .grid { grid-template-columns: 1fr; }
+            .main-form-title { font-size: 18px; }
+        }
+
+        .btn-send {
+            width: 100%; height: 55px; background: var(--logo-blue); color: white; border: none; border-radius: 12px;
+            font-size: 18px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center;
+            gap: 12px; margin-top: 25px; transition: 0.3s;
+        }
+        .btn-send:hover { background: var(--logo-orange); transform: translateY(-3px); }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="header">
+        <div class="header-content">
+            <p class="logo-text">الفرقدين لخدمات الحجاج</p>
+            <p class="sub-text">اللهم اجعل لنا إلى بيتك الحرام سبيلاً..</p>
+        </div>
+        <img src="https://i.postimg.cc/W3x6Xkr6/dwn-ʿnwan-(mnshwr-Instagram-(tsmym-45)).png" alt="شعار الفرقدين" class="logo-img">
+    </div>
+    
+    <div class="header-borders">
+        <div class="line line-yellow"></div>
+        <div class="line line-orange"></div>
+        <div class="line line-blue"></div>
+    </div>
+
+    <div class="content">
+        <div class="main-form-title">
+            <i class="fas fa-file-alt"></i> استمارة تسجيل الحجاج لسنة 1447هـ
+        </div>
+
+        <form id="hajjForm">
+            <div class="section-title"><i class="fas fa-user-circle"></i> البيانات الشخصية</div>
+            
+            <div class="form-group">
+                <label>الاسم الكامل</label>
+                <div class="input-wrapper">
+                    <i class="fas fa-user"></i>
+                    <input type="text" id="name" placeholder="أدخل الاسم الثلاثي كما في الهوية" required>
+                </div>
+            </div>
+
+            <div class="grid">
+                <div class="form-group">
+                    <label>رقم الهوية / السجل</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-id-card"></i>
+                        <input type="text" id="identity" placeholder="10xxxxxxxx" maxlength="10">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>تاريخ الميلاد (Day/Month/Year)</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-calendar-alt"></i>
+                        <input type="text" id="dob" class="date-input" placeholder="DD/MM/YYYY" maxlength="10">
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid">
+                <div class="form-group">
+                    <label>رقم الجوال</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-phone"></i>
+                        <input type="tel" id="phone" placeholder="05xxxxxxxx" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>البريد الإلكتروني</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" id="email" placeholder="example@mail.com">
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>رقم الآيبان (IBAN)</label>
+                <div class="input-wrapper">
+                    <i class="fas fa-university"></i>
+                    <input type="text" id="iban" placeholder="SAxxxxxxxxxxxxxxxxxxxx">
+                </div>
+            </div>
+
+            <div class="section-title"><i class="fas fa-map-marker-alt"></i> معلومات السكن</div>
+
+            <div class="grid">
+                <div class="form-group">
+                    <label>المنطقة</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-map"></i>
+                        <select id="region">
+                            <option value="الشرقية" selected>المنطقة الشرقية</option>
+                            <option value="الوسطى">المنطقة الوسطى</option>
+                            <option value="الغربية">المنطقة الغربية</option>
+                            <option value="الشمالية">المنطقة الشمالية</option>
+                            <option value="الجنوبية">المنطقة الجنوبية</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>المدينة</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-city"></i>
+                        <input type="text" id="city" placeholder="مثال: الدمام">
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-title"><i class="fas fa-kaaba"></i> خيارات الحجز</div>
+
+            <div class="grid">
+                <div class="form-group">
+                    <label>نوع الباقة</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-star"></i>
+                        <select id="package">
+                            <option value="VIP المميزة">باقة VIP المميزة</option>
+                            <option value="باقة مكة">باقة مكة</option>
+                            <option value="الاقتصادية">الباقة الاقتصادية</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>عدد المرافقين</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-users"></i>
+                        <input type="number" id="count" placeholder="0" min="0">
+                    </div>
+                </div>
+            </div>
+
+            <button type="button" class="btn-send" onclick="sendToWhatsapp()">
+                <i class="fab fa-whatsapp"></i> إرسال البيانات عبر الواتساب
+            </button>
+        </form>
+    </div>
+</div>
+
+<script>
+    // خاصية إضافة السلاش تلقائياً لمنع أخطاء الإدخال والتداخل
+    document.getElementById('dob').addEventListener('input', function (e) {
+        var v = this.value.replace(/\D/g, '').match(/(.{0,2})(.{0,2})(.{0,4})/);
+        this.value = !v[2] ? v[1] : v[1] + '/' + v[2] + (v[3] ? '/' + v[3] : '');
+    });
+
+    function sendToWhatsapp() {
+        const d = {
+            name: document.getElementById('name').value.trim(),
+            identity: document.getElementById('identity').value.trim() || "لم يذكر",
+            dob: document.getElementById('dob').value.trim() || "لم يذكر",
+            phone: document.getElementById('phone').value.trim(),
+            email: document.getElementById('email').value.trim() || "لم يذكر",
+            iban: document.getElementById('iban').value.trim() || "لم يذكر",
+            region: document.getElementById('region').value || "غير محدد",
+            city: document.getElementById('city').value.trim() || "غير محدد",
+            pkg: document.getElementById('package').value,
+            count: document.getElementById('count').value.trim() || "لا يوجد"
+        };
+
+        if(!d.name || !d.phone) {
+            alert("يرجى إدخال البيانات الأساسية (الاسم والجوال).");
+            return;
+        }
+
+        const whatsappNumber = "966546802414";
+        const message = `*استمارة تسجيل حجاج 1447هـ*` + `%0A` +
+            `----------------------------------` + `%0A` +
+            `*الاسم:* ${d.name}` + `%0A` +
+            `*الهوية:* ${d.identity}` + `%0A` +
+            `*تاريخ الميلاد:* ${d.dob}` + `%0A` +
+            `*الجوال:* ${d.phone}` + `%0A` +
+            `*الإيميل:* ${d.email}` + `%0A` +
+            `*الايبان:* ${d.iban}` + `%0A` +
+            `----------------------------------` + `%0A` +
+            `*الموقع:* ${d.region} - ${d.city}` + `%0A` +
+            `----------------------------------` + `%0A` +
+            `*الباقة:* ${d.pkg}` + `%0A` +
+            `*المرافقين:* ${d.count}` + `%0A` +
+            `----------------------------------`;
+
+        window.open(`https://wa.me/${whatsappNumber}?text=${message}`, '_blank');
+    }
+</script>
+
+</body>
+</html>
